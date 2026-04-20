@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="CodeSense AI candidate assessment interface">
+	<title>CodeSense AI | Candidate Assessment</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="app-shell">
+		<header class="topbar">
+			<div class="brand-lockup">
+				<span class="brand-mark">CS</span>
+				<div>
+					<p class="eyebrow">CodeSense AI</p>
+					<h1>Candidate Assessment</h1>
+				</div>
+			</div>
+
+			<div class="topbar-actions">
+				<div class="status-pill">
+					<span class="status-dot"></span>
+					Python workspace ready
+				</div>
+				<button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle color theme">
+					<span class="theme-toggle__icon" aria-hidden="true">◐</span>
+					<span class="theme-toggle__label">Dark mode</span>
+				</button>
+			</div>
+		</header>
+
+		<main class="assessment-layout">
+			<section class="problem-panel surface">
+				<div class="panel-header">
+					<div>
+						<p class="eyebrow">Assessment 01</p>
+						<h2>Balanced Parentheses</h2>
+					</div>
+					<span class="difficulty-tag">Medium</span>
+				</div>
+
+				<p class="problem-copy">
+					Write a function that determines whether a string of brackets is balanced.
+					The input may contain <strong>()</strong>, <strong>[]</strong>, and <strong>{}</strong>.
+					Return <strong>true</strong> only when every opening bracket has the correct closing pair in the proper order.
+				</p>
+
+				<div class="details-grid">
+					<article>
+						<span class="details-label">Constraint</span>
+						<p>Use an $O(n)$ approach with a stack.</p>
+					</article>
+					<article>
+						<span class="details-label">Input</span>
+						<p>A single string containing brackets and optional characters.</p>
+					</article>
+					<article>
+						<span class="details-label">Output</span>
+						<p>Boolean result indicating whether the sequence is valid.</p>
+					</article>
+				</div>
+
+				<div class="sample-block">
+					<span class="details-label">Example</span>
+					<pre><code>Input: "{[()()]}"
+Output: true</code></pre>
+				</div>
+			</section>
+
+			<section class="editor-panel surface">
+				<div class="panel-header editor-header">
+					<div>
+						<p class="eyebrow">Code Editor</p>
+						<h2>Python</h2>
+					</div>
+					<button id="submitCode" class="submit-button" type="button">Submit Code</button>
+				</div>
+
+				<div id="editor" class="editor-canvas" aria-label="Code editor"></div>
+			</section>
+		</main>
+	</div>
+
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.45.0/min/vs/loader.min.js"></script>
+	<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+"""CodeSense AI Django project package."""
